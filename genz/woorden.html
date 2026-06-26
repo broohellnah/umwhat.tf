@@ -1,0 +1,473 @@
+<!doctype html>
+
+<html lang="en">
+
+<style>
+
+body {
+
+background: #2A7B9B;
+
+background: radial-gradient(circle, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 72%, rgba(237, 221, 83, 1) 100%);}
+
+</style>
+
+
+
+
+</style>
+  <head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Basic React Template</title>
+
+    <link rel="stylesheet" href="./style.css" />
+
+  </head>
+
+  <body>
+
+    <div id="app"></div>
+
+    <script type="module" src="./script.js"></script>
+
+  </body>
+
+</html>
+
+
+
+
+<style>
+
+/* Glassmorphism Card */
+
+.glass-card {
+
+  position: relative;
+
+  width: 100%;
+
+  height: 300px;
+
+  border-radius: 18px;
+
+  background: rgba(69, 10, 10, 0.2);
+
+  backdrop-filter: blur(18px) saturate(150%);
+
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+
+  border: 1px solid rgba(252, 165, 165, 0.2);
+
+  box-shadow: 0px 10px 35px 0 rgba(0, 0, 0, 0.35),
+
+    inset 0 0 100px rgba(239, 68, 68, 0.15),
+
+    inset 0px 0px 4px 2px rgba(255, 255, 255, 0.12);
+
+  overflow: hidden;
+
+}
+
+
+
+/* Content styling */
+
+.card-content {
+
+  position: relative;
+
+  z-index: 10;
+
+  width: 100%;
+
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  padding: 24px;
+
+  color: white;
+
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+
+}
+
+
+.card-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+}
+
+
+.user-info {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+}
+
+
+.avatar {
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 2px solid #3b82f6;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+
+.avatar-icon {
+
+  width: 20px;
+
+  height: 20px;
+
+  color: #3b82f6;
+
+}
+
+
+.user-details {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+
+.user-name {
+
+  font-weight: 600;
+
+  margin: 0;
+
+}
+
+
+.user-role {
+
+  font-size: 12px;
+
+  opacity: 0.7;
+
+  margin: 0;
+
+}
+
+
+.notification-icon {
+
+  width: 20px;
+
+  height: 20px;
+
+  opacity: 0.5;
+
+}
+
+
+.card-body {
+
+  text-align: center;
+
+  margin-top: 8px;
+
+}
+
+
+.card-title {
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  margin: 0 0 4px 0;
+
+}
+
+
+.card-description {
+
+  font-size: 14px;
+
+  opacity: 0.7;
+
+  margin: 0 0 16px 0;
+
+}
+
+
+.glass-button {
+
+  width: 94%;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  color: white;
+
+  padding: 8px 16px;
+
+  border-radius: 8px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(8px);
+
+  -webkit-backdrop-filter: blur(8px);
+
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  transition: all 0.2s ease;
+
+}
+
+
+}
+
+
+.glass-button:hover {
+
+  background: rgba(255, 255, 255, 0.2);
+
+}
+
+
+.glass-button:focus {
+
+  outline: none;
+
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.4);
+
+
+}
+
+
+.card-tip {
+
+  font-size: 12px;
+
+  text-align: center;
+
+  color: #e0e6ed;
+
+  margin: 16px 0 0 0;
+
+}
+
+</style>
+
+
+   <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="card-title">Over Gen Z taal</h3>
+
+         <p class="card-description">Een informatieve website voor de nieuwe generatie</p>
+
+<h3 class="glass-button">Woord: Lowkey</h3>
+
+
+<p class="glass-button"> Een woord dat vaak wordt gebruikt om iemand zijn mening te uiten (bijvoorbeeld: Ik vind dit lowkey echt heel vervelend), origineel was het een woord dat iets betekent als iets niet heel groots, of iets wat niet echt een probleem is, verder wordt het vaak midden in een zin gevoegd zonder veel betekenis. In kort, lowkey wordt vaak gebruikt om de gebruiker zijn mening te delen met lage intensiteit </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: Rizz</h3>
+
+        <p class="glass-button">Een afkorting voor het Engelse woord charisma, als iemand veel rizz heeft, is dat persoon erg populair of aantrekkelijk, tegenwoordig wordt dit woord vaak gebruikt in een onserieuze context, ontstaan door de streamer en YouTuber Kai Cenat</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: Gooning</h3>
+
+        <p class="glass-button">Een ander woord voor als een persoon zichzelf 'bevredigd' en hier extreem veel plezier in heeft, de term is ontstaan in corona en wordt vaak gebruikt om filters bij sociale media te omzeilen</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: profing</h3>
+
+        <p class="glass-button">Een woord met dezelfde betekenis als gooning waar we het over hebben gehad, deze term is ontstaan door de YouTuber en TikTokker Diemarchive, deze twee termen lijken extreem op elkaar https://www.youtube.com/shorts/J5JmxB0UCtw</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: 67</h3>
+
+        <p class="glass-button">Dit woord draagt niet een bepaalde betekenis bij zich, maar is meer een soort bekend (en door vele gehaat) internetfenomeen. Deze meme werd voor het eerst gepopulariseerd toen een kind tijdens een basketbalwedstrijd in de camera van een vreemde 67 schreeuwde terwijl hij zijn handen op en neer bewoog, dit was waarschijnlijk een referentie naar dit nummer: Skrilla - Doot Doot (6 7). Op een punt werd deze meme gigantisch en als iemand maar ook durft om de twee nummers te zeggen dan zou dat persoon snel spijt hebben omdat er 4000 kinderen op de top van hun longen aan het schreeuwen zijn om hem heen.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Twin:</h3>
+
+        <p class="glass-button">Twin is een naam die veel mensen gebruiken tegen goede vrienden, partners of soms familie die vaak vergelijkbare interesses, stijl of kenmerken delen, de term is ontstaan dankzij Amerikaanse Afrikaanse hiphopcultuur en is extreem snel verspreid op social media.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Son:</h3>
+
+        <p class="glass-button">Wordt gebruikt op dezelfde manier als Twin, je kunt veel afbeeldingen vinden van een dikke versie van de acteur Anthony Mackie en voegen bij deze afbeelding het woord Son toe, vaak zijn hier ook extreem veel variaties van Originele afbeelding: Geedite versie:</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: slop</h3>
+
+        <p class="glass-button">Slop is een term die vaak wordt gebruikt om iemands afkeer tegen lage kwaliteit, geautomatiseerde of gedachteloze digitale content te kritiseren, het ontstaan van dit woord is vaag, maar zoals met meeste woorden is dit waarschijnlijk ontstaan op TikTok of een andere vorm van sociale media</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: chud</h3>
+
+        <p class="glass-button">Een manier om een persoon zonder goede kwaliteiten te beschrijven. De persoon is onaantrekkelijk, vervelend, gemeen of gewoon een gigantische loser, dit woord komt van het acroniem Cannibalistic Humanoid Underground Dweller uit de horrorfilm uit 1984, C.H.U.D. en werd in 2006 verder gepopulariseerd door de acteur Kevin Smith</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: W en L</h3>
+
+        <p class="glass-button">Deze woorden worden vaak gebruikt om iets goeds of slechts uit te beelden W staat voor Win en wordt gebruikt in positieve context, L staat voor Loss en wordt gebruikt in negatieve context, Deze woorden komen uit gamingcultuur.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="glass-card">
+
+    <div class="card-content">
+
+      <div class="card-body">
+
+        <h3 class="glass-button">Woord: Troll</h3>
+
+        <p class="glass-button">Een term gebruikt richting mensen die moreel controversiële dingen doen online om zoveel mogelijk aandacht, chaos of vernietiging te veroorzaken, deze term komt vreemd genoeg van vissen, Trollen is een techniek waarbij aas achter een bewegende boot te houden om te zien of er iets bijt, hetzelfde gebeurt online, een Troll zegt iets slechts en kijkt of er een andere gebruiker bijt.</p>
+
+      </div>
+
+    </div>
+
+  </div>
